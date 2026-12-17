@@ -1,0 +1,8 @@
+{
+  "_howto": "Edit this one file to change hours. 24h times, Central Time. Each day is a list of [open, close]; an empty list means closed.",
+  "timezone": "America/Chicago",
+  "days": {
+    "mon": [["09:00", "18:00"]], "tue": [["09:00", "18:00"]], "wed": [["09:00", "18:00"]],
+    "thu": [["09:00", "18:00"]], "fri": [["09:00", "18:00"]], "sat": [["09:00", "17:00"]], "sun": []
+  }
+}
